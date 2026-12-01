@@ -41,6 +41,8 @@ export async function generateTeamFrame({
   members = [],
   teamName = "",
 }) {
+  const safeTeamName = typeof teamName === "string" ? teamName.trim() : "";
+
   const validMembers = members
     .filter(
       (member) =>
@@ -123,7 +125,7 @@ export async function generateTeamFrame({
 
   drawHeader(
     ctx,
-    teamName,
+    safeTeamName,
     loadedMembers.length
   );
 
