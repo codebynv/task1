@@ -769,3 +769,15 @@ The selection framework describes **Proof of building**, **Task performance**, *
 ### **ONE MORE BUILDER. ONE MORE FRAME.**
 
 </div>
+
+## Output quality checklist
+
+Before sharing a generated Builder ID or Team Frame, verify the complete output path:
+
+1. Upload a supported image and confirm the preview uses the selected file.
+2. Enter a name, role, and stack, then check that each value appears correctly in the generated design.
+3. Generate an individual Builder ID and a team frame with multiple builders.
+4. Download the PNG and open the exported file to confirm it matches the on-screen preview.
+5. Check the layout at a narrow mobile viewport and confirm that long names or stack labels do not overflow.
+6. Test the share flow and confirm the intended event hashtag is included.
+
