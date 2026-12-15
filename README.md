@@ -781,3 +781,12 @@ Before sharing a generated Builder ID or Team Frame, verify the complete output 
 5. Check the layout at a narrow mobile viewport and confirm that long names or stack labels do not overflow.
 6. Test the share flow and confirm the intended event hashtag is included.
 
+## Image input and export edge cases
+
+In addition to the standard generation flow, review image handling at the boundaries:
+
+- Test portrait, landscape, and unusually small source images.
+- Confirm that transparent images render against the intended frame background.
+- Check long names and stack labels for wrapping, clipping, and overlap.
+- Handle unsupported or unreadable image files with a clear validation message.
+- Confirm that the downloaded PNG preserves the expected dimensions and does not include unintended page elements.
