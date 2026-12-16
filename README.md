@@ -790,3 +790,7 @@ In addition to the standard generation flow, review image handling at the bounda
 - Check long names and stack labels for wrapping, clipping, and overlap.
 - Handle unsupported or unreadable image files with a clear validation message.
 - Confirm that the downloaded PNG preserves the expected dimensions and does not include unintended page elements.
+
+## Input and output validation notes
+
+For each supported input, record the accepted format, required fields, and behaviour for empty or malformed values. Check that generated output can be opened by the intended consumer and that validation errors explain how to correct the input.
