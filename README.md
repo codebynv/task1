@@ -798,3 +798,7 @@ For each supported input, record the accepted format, required fields, and behav
 ## Canvas rendering checks
 
 Check the generated frame at the intended export dimensions as well as in the browser preview. Verify image crop and positioning, text alignment, font availability, and high-density display behavior so the downloaded image remains legible.
+
+## Canvas rendering checks
+
+Check the generated frame at the intended export dimensions as well as in the browser preview. Verify image crop and positioning, text alignment, font availability, and high-density display behavior so the downloaded image remains legible.
