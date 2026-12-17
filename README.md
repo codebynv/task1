@@ -794,3 +794,7 @@ In addition to the standard generation flow, review image handling at the bounda
 ## Input and output validation notes
 
 For each supported input, record the accepted format, required fields, and behaviour for empty or malformed values. Check that generated output can be opened by the intended consumer and that validation errors explain how to correct the input.
+
+## Canvas rendering checks
+
+Check the generated frame at the intended export dimensions as well as in the browser preview. Verify image crop and positioning, text alignment, font availability, and high-density display behavior so the downloaded image remains legible.
