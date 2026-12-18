@@ -802,3 +802,7 @@ Check the generated frame at the intended export dimensions as well as in the br
 ## Canvas rendering checks
 
 Check the generated frame at the intended export dimensions as well as in the browser preview. Verify image crop and positioning, text alignment, font availability, and high-density display behavior so the downloaded image remains legible.
+
+## Export reliability checklist
+
+Verify that the export action uses the current generated state rather than an earlier preview. Check the file name, MIME type, dimensions, and download behavior, then open the exported image independently to confirm it is complete.
