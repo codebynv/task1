@@ -806,3 +806,14 @@ Check the generated frame at the intended export dimensions as well as in the br
 ## Export reliability checklist
 
 Verify that the export action uses the current generated state rather than an earlier preview. Check the file name, MIME type, dimensions, and download behavior, then open the exported image independently to confirm it is complete.
+
+## Canvas export quality checklist
+
+Review generated Builder ID and team-frame images as output artifacts:
+
+- Confirm that names and role labels remain readable at the final export size.
+- Check that uploaded portraits are cropped without hiding important facial features.
+- Inspect text and image alignment near every frame edge.
+- Verify that the output dimensions match the intended sharing format.
+- Compare the downloaded file with the on-screen preview.
+- Test long names and missing optional fields so the layout remains intentional.
