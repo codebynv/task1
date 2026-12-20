@@ -817,3 +817,14 @@ Review generated Builder ID and team-frame images as output artifacts:
 - Verify that the output dimensions match the intended sharing format.
 - Compare the downloaded file with the on-screen preview.
 - Test long names and missing optional fields so the layout remains intentional.
+
+## Upload input validation review
+
+Review the image-upload path with both valid and invalid inputs:
+
+- Check how the interface responds when no file is selected.
+- Reject unsupported file formats with a clear explanation.
+- Handle unusually large images without freezing the page.
+- Confirm that a failed image decode does not leave a stale preview in place.
+- Keep the original file name and generated output state distinct.
+- Make it clear when a user needs to select another image before generating again.
