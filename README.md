@@ -828,3 +828,14 @@ Review the image-upload path with both valid and invalid inputs:
 - Confirm that a failed image decode does not leave a stale preview in place.
 - Keep the original file name and generated output state distinct.
 - Make it clear when a user needs to select another image before generating again.
+
+## Generated graphic contrast review
+
+Check that the generated identity graphic remains readable across its visual elements:
+
+- Review text against both light and dark parts of the background.
+- Confirm important labels do not rely on color alone to communicate meaning.
+- Check small typography at the actual downloaded image size.
+- Inspect portraits and decorative overlays for unintended obstruction.
+- Keep visual emphasis consistent between individual and team formats.
+- Review the output on a typical phone display as well as on desktop.
