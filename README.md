@@ -839,3 +839,8 @@ Check that the generated identity graphic remains readable across its visual ele
 - Inspect portraits and decorative overlays for unintended obstruction.
 - Keep visual emphasis consistent between individual and team formats.
 - Review the output on a typical phone display as well as on desktop.
+
+
+## Canvas Export Quality Checks
+
+Before exporting a generated graphic, verify that the canvas dimensions match the intended output size and that text remains readable at the final scale. Check font loading and fallback behavior, preserve aspect ratio, and use a predictable filename. Release temporary object URLs after downloads to avoid unnecessary memory retention.
