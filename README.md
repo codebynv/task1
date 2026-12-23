@@ -844,3 +844,8 @@ Check that the generated identity graphic remains readable across its visual ele
 ## Canvas Export Quality Checks
 
 Before exporting a generated graphic, verify that the canvas dimensions match the intended output size and that text remains readable at the final scale. Check font loading and fallback behavior, preserve aspect ratio, and use a predictable filename. Release temporary object URLs after downloads to avoid unnecessary memory retention.
+
+
+## Font Loading and Fallback Validation
+
+Check that the design remains readable before custom fonts finish loading and when a font file is unavailable. Use a sensible system fallback stack, avoid layout shifts caused by late font swaps, and verify that exported graphics use the intended font metrics. Keep font assets licensed and locally available when required.
