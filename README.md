@@ -849,3 +849,8 @@ Before exporting a generated graphic, verify that the canvas dimensions match th
 ## Font Loading and Fallback Validation
 
 Check that the design remains readable before custom fonts finish loading and when a font file is unavailable. Use a sensible system fallback stack, avoid layout shifts caused by late font swaps, and verify that exported graphics use the intended font metrics. Keep font assets licensed and locally available when required.
+
+
+## Accessible Contrast and Color Checks
+
+Check text, icons, and interactive states against their backgrounds at the actual display size. Do not rely on color alone to communicate selection, success, or errors; pair color changes with labels or other visual cues. Review hover, focus, disabled, and error states for sufficient contrast.
