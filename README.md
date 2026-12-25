@@ -854,3 +854,8 @@ Check that the design remains readable before custom fonts finish loading and wh
 ## Accessible Contrast and Color Checks
 
 Check text, icons, and interactive states against their backgrounds at the actual display size. Do not rely on color alone to communicate selection, success, or errors; pair color changes with labels or other visual cues. Review hover, focus, disabled, and error states for sufficient contrast.
+
+
+## Export Filename and Format Validation
+
+Use predictable filenames that identify the generated asset without unsafe characters or accidental overwrites. Match the file extension to the actual encoded image format, and verify the downloaded file opens successfully. Handle repeated exports deliberately so users can distinguish versions without losing earlier work.
