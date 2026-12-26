@@ -859,3 +859,8 @@ Check text, icons, and interactive states against their backgrounds at the actua
 ## Export Filename and Format Validation
 
 Use predictable filenames that identify the generated asset without unsafe characters or accidental overwrites. Match the file extension to the actual encoded image format, and verify the downloaded file opens successfully. Handle repeated exports deliberately so users can distinguish versions without losing earlier work.
+
+
+## Device Pixel Ratio Handling
+
+When rendering graphics for export, account for the device pixel ratio so the output remains sharp on high-density displays. Keep the logical canvas dimensions separate from its backing-store dimensions, scale drawing coordinates consistently, and verify that exported dimensions match the intended output size.
