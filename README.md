@@ -864,3 +864,8 @@ Use predictable filenames that identify the generated asset without unsafe chara
 ## Device Pixel Ratio Handling
 
 When rendering graphics for export, account for the device pixel ratio so the output remains sharp on high-density displays. Keep the logical canvas dimensions separate from its backing-store dimensions, scale drawing coordinates consistently, and verify that exported dimensions match the intended output size.
+
+
+## Clipboard Export Behavior
+
+If the tool supports copying generated content, provide a clear indication when the clipboard operation succeeds or fails. Handle browser permission restrictions and avoid reporting success before the copy request completes. Keep a download or manual-selection fallback available when clipboard access is unavailable.
