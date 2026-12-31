@@ -874,3 +874,8 @@ If the tool supports copying generated content, provide a clear indication when 
 ## Canvas Aspect Ratio Handling
 
 Preserve the intended aspect ratio when the canvas is resized or exported. Calculate dimensions from a single source of truth, avoid stretching artwork to fit arbitrary bounds, and make cropping behavior explicit when a target format has a different ratio. Test portrait, landscape, and square inputs.
+
+
+## Export Boundary and Empty-State Checks
+
+Test export behavior when the canvas is empty, partially outside its bounds, or contains only transparent content. Define whether an empty export is blocked or intentionally allowed, and give the user a clear explanation. Verify that clipping and background behavior remain consistent across supported output formats.
