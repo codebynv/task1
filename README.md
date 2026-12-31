@@ -869,3 +869,8 @@ When rendering graphics for export, account for the device pixel ratio so the ou
 ## Clipboard Export Behavior
 
 If the tool supports copying generated content, provide a clear indication when the clipboard operation succeeds or fails. Handle browser permission restrictions and avoid reporting success before the copy request completes. Keep a download or manual-selection fallback available when clipboard access is unavailable.
+
+
+## Canvas Aspect Ratio Handling
+
+Preserve the intended aspect ratio when the canvas is resized or exported. Calculate dimensions from a single source of truth, avoid stretching artwork to fit arbitrary bounds, and make cropping behavior explicit when a target format has a different ratio. Test portrait, landscape, and square inputs.
