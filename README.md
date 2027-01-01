@@ -879,3 +879,8 @@ Preserve the intended aspect ratio when the canvas is resized or exported. Calcu
 ## Export Boundary and Empty-State Checks
 
 Test export behavior when the canvas is empty, partially outside its bounds, or contains only transparent content. Define whether an empty export is blocked or intentionally allowed, and give the user a clear explanation. Verify that clipping and background behavior remain consistent across supported output formats.
+
+
+## Canvas Coordinate Mapping
+
+Keep pointer and drawing coordinates consistent when the canvas is displayed at a size different from its internal resolution. Convert client coordinates using the canvas bounding rectangle and backing dimensions, and account for scaling before applying drawing operations. Test clicks and drags near every edge at multiple viewport sizes.
